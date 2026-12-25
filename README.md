@@ -1,6 +1,6 @@
 # Xfce Frostgate
 
-**`xfce-frostgate`** — a Windows 10/UAC-style *secure desktop* Polkit
+**`xfce-frostgate`** a Windows 10/UAC-style *secure desktop* Polkit
 authentication agent for Xfce 4.
 
 When an application needs administrator rights, Frostgate replaces the
@@ -10,7 +10,7 @@ card — nothing else on screen can be clicked or typed into until you
 authenticate or cancel. *Frost* for the frosted-glass backdrop, *gate*
 for the authentication gate in front of it.
 
-Built only on the stack Xfce itself uses — C, GTK 3, libxfce4ui and
+Built only on the stack Xfce itself uses C, GTK 3, libxfce4ui and
 libpolkit-agent-1 (the same library xfce-polkit/mate-polkit use).
 No Zenity, KDialog, Python, or other third-party prompt tools.
 
