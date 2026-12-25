@@ -58,4 +58,4 @@ sudo make uninstall
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+GNU GPL v2.0 - see [LICENSE](LICENSE).
