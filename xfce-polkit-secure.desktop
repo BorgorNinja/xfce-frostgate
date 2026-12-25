@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=PolicyKit Authentication Agent (Xfce Secure Desktop)
+Comment=Native Xfce Polkit agent with blurred secure-desktop prompt
+Exec=xfce-polkit-agent-secure
+Terminal=false
+Type=Application
+NoDisplay=true
+OnlyShowIn=XFCE;
+X-GNOME-Autostart-enabled=true
